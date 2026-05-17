@@ -1,0 +1,1 @@
+<form action='LoginServlet'><input name='email'><input type='password' name='password'><button>Login</button></form>

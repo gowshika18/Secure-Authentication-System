@@ -1,0 +1,1 @@
+package util; import java.sql.*; public class DBConnection{ public static Connection get(){ try{return DriverManager.getConnection("jdbc:mysql://localhost:3306/authdb","root","password");}catch(Exception e){throw new RuntimeException(e);} } }
